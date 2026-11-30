@@ -1,0 +1,10 @@
+Kim 95
+Lee 82
+Park 77
+Choi 91
+Jung 68
+Kang 85
+Yoon 73
+Lim 88
+Han 59
+Oh 79
